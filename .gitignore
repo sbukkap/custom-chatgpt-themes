@@ -1,0 +1,8 @@
+# Chrome Extension / general
+node_modules/
+dist/
+*.crx
+.vscode/
+.DS_Store
+.env
+/*.log

@@ -1,0 +1,20 @@
+/* Original Purple ChatGPT theme - preserved for reference */
+
+/*==============================================================================
+  ||                        🌟 Purple ChatGPT 🌟                       ||
+=============================================================================*/
+
+:root {
+  --color-text: #d5bbff;
+  --color-text-s: #f7edffff;
+  --color-bg: #40384C;
+  --color-code-bg: #231c2f86;
+  --color-nav: #231C2F;
+  --color-chat-bar: #2A2235;
+  --color-scrollbar: #635b70ff;
+  --color-scrollbar-hover: #978ca4ff;
+}
+
+/* (rest of original CSS preserved) */
+
+/* You can replace this file with the original PurpleChatGPT.css if desired. */

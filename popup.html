@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatGPT Theme Customizer</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { width: 320px; background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); color: #e0e0e0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; padding: 16px; }
+    .container { display: flex; flex-direction: column; gap: 12px; }
+    h1 { font-size: 18px; color: #ffffff; margin-bottom: 5px; }
+    .subtitle { font-size: 12px; color: #999; margin-bottom: 10px; }
+    .status { padding: 10px; background-color: rgba(74, 222, 128, 0.1); border-left: 3px solid #4ade80; border-radius: 4px; font-size: 12px; text-align: center; color: #4ade80; }
+    .theme-preview { padding: 12px; background: rgba(255,255,255,0.03); border-radius: 4px; font-size: 12px; }
+    .theme-preview-title { color: #999; font-size: 11px; text-transform: uppercase; margin-bottom: 8px; }
+    .color-samples { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .color-sample { height: 30px; border-radius: 3px; border: 1px solid rgba(255,255,255,0.06); }
+    .quick-themes { display: grid; grid-template-columns: repeat(2,1fr); gap: 8px; margin-bottom: 12px; }
+    .quick-theme-btn { padding: 8px; border: 1px solid rgba(255,255,255,0.12); border-radius: 4px; background: rgba(255,255,255,0.03); color: #e0e0e0; cursor:pointer; font-size:12px; font-weight:500; }
+    .quick-theme-btn.active { background: #4ade80; color: #000; border-color: #4ade80; }
+    .button { padding: 10px 14px; background: #4ade80; color: #000; border: none; border-radius: 4px; cursor: pointer; font-size: 13px; font-weight: 600; width: 100%; }
+    .info-text { font-size: 11px; color: #999; text-align: center; }
+    .divider { height:1px; background: rgba(255,255,255,0.06); margin: 8px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div>
+      <h1>🎨 Theme Customizer</h1>
+      <p class="subtitle">Personalize your ChatGPT</p>
+    </div>
+
+    <div class="status">
+      Current theme: <strong id="currentTheme">Purple</strong>
+    </div>
+
+    <div class="theme-preview">
+      <div class="theme-preview-title">Current Colors</div>
+      <div class="color-samples" id="colorSamples"></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div>
+      <p class="subtitle" style="margin-bottom:8px;">Quick Themes</p>
+      <div class="quick-themes" id="quickThemes"></div>
+    </div>
+
+    <button class="button" id="settingsBtn">⚙️ Open Full Settings</button>
+    <p class="info-text">Changes apply instantly to ChatGPT</p>
+  </div>
+
+  <script src="scripts/popup.js"></script>
+</body>
+</html>
