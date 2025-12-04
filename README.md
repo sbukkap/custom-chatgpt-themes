@@ -1,6 +1,6 @@
 # Custom ChatGPT Themes
 
-This repository contains a Chrome extension that lets you apply and customize color themes for the ChatGPT web interface.
+As a fun project, i built a Chrome extension that lets you apply and customize color themes for the ChatGPT web interface.
 
 The extension includes:
 - Quick presets (Purple, Blue, Green, Orange, Red, Pink, Dark)
